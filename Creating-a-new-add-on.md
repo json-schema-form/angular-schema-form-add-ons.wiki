@@ -23,3 +23,7 @@ The technical documentation on how to extend ASF is version specific, and theref
 Think long-term. Be a collaborator. Welcome and value other's input.
 If the project succeeds, it will be in use for several years. It is seldom that life doesn't change at all, so think cooperation and try to entice and invite other developers to share the experience with you. 
 
+### I still do not know what to do!
+
+No problem, we are here to help, ask the other add-on developers in the gitter chat room: [![ASFAO gitter room https://gitter.im/OptimalBPM/angular-schema-form-add-ons](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/OptimalBPM/angular-schema-form-add-ons?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+ 
