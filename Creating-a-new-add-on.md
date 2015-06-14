@@ -16,6 +16,8 @@ The norm is angular-schema-form-**my-add-on-name**. I is recommended that you fo
 
 Try to make the add-on implement and use as many of the existing options and features of ASF as possible.  If you, for example, want to extend some built-in component, make your add-on act as the built-in component(within reason of course), so that users can easily change to and from using it. 
 
+The documentation on how to extend ASF is currently located [here](https://github.com/OptimalBPM/angular-schema-form-add-ons/blob/master/documentation/extending.md)
+
 ### How should I approach the project?
 
 Think long-term. Be a collaborator. Welcome and value other's input.
