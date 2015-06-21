@@ -44,7 +44,7 @@ If the project succeeds, it will be in use for several years. It is seldom that 
 * put effort in writing the documentation for your add on. This is *very* important. 
 
 #### Remember:
-* This is open source, *no one* is obliged to help you. So be super nice and don't ask questions where the responder has to do your work. Do not use slang. Carefully proofread your question.
+* This is open source, and unless you are paying for it, *no one* is obliged to help you. So be super nice and don't ask questions where the responder has to do your work. Do not use slang. Carefully proofread your question.
 * The language in open source is almost exclusively English. 
 Poor language can make it almost impossible to understand an already complicated problem.<br />
 If you have poor command of English, it is especially important to use examples when explaining yourself(plunkr etc.). Keep sentences short, use short paragraphs. 
