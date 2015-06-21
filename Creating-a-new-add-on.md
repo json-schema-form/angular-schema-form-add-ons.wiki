@@ -21,7 +21,7 @@ The technical documentation on how to extend ASF is version specific, and theref
 ## How should I build it?
 
 What? Building a script application? Yes, yo have to.
-In the most basic case, which is applicably to basically all ASF add-ons, they are:
+In the most basic case, which is applicable to basically all ASF add-ons, these steps are required:
 * concatenation - Creating the .js-files that are actually run by the web application. Mainly, this is about injecting the template caches into the top of the files.
 * minification - to lessen the amount of data having to be loaded by the client, all empty space is removed, the syntax tree is optimized, and all variable and function names are shortened. This [uglyfication](http://lisperator.net/uglifyjs/) often result in significantly smaller(and harder to read) code.
 
