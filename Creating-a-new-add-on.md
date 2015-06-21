@@ -51,7 +51,7 @@ If you have poor command of English, it is especially important to use examples 
 
 ### Done, I have now created a working add-on!
 
-Well done! But you are not completely done, if you want anyone else is to see it, you will need to [publish it]()
+Well done! But you are not completely done, if you want anyone else is to see it, you will need to [publish it](https://github.com/OptimalBPM/angular-schema-form-add-ons/wiki/Publishing-the-add-on)
 ### I still do not know what to do!
 
 No problem, we are here to help, ask the other add-on developers in the gitter chat room: [![ASFAO gitter room https://gitter.im/OptimalBPM/angular-schema-form-add-ons](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/OptimalBPM/angular-schema-form-add-ons?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
