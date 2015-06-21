@@ -35,22 +35,19 @@ The convention for ASF add-ons is using gulp. It is therefore highly recommended
 Think long-term. Be a collaborator. Welcome and value other's input.
 If the project succeeds, it will be in use for several years. It is seldom that life doesn't change at all, so think cooperation and try to entice and invite other developers to share the experience with you.
 
-Learn:
+#### Learn:
 * all git hub concepts, like issues and pull requests.
 * to create a plunkr example, it is useful to get help, but also to pinpoint a problem. 
 
-Do:
+#### Do:
 * add a gitter chat to your project. This is a really nice way to 
 * put effort in writing the documentation for your add on. This is *very* important. 
 
-
-Remember, this is open source, *no one* is obliged to help you. So be super nice and don't ask questions where the responder has to do your work. Do not use slang. Carefully proofread your question.
-
-And one last thing, the language in open source is almost exclusively English. 
+#### Remember:
+* This is open source, *no one* is obliged to help you. So be super nice and don't ask questions where the responder has to do your work. Do not use slang. Carefully proofread your question.
+* The language in open source is almost exclusively English. 
 Poor language can make it almost impossible to understand an already complicated problem.
-
 If you have poor command of English, it is especially important to use examples when explaining yourself(plunkr etc.). Keep sentences short, use short paragraphs. 
-
 
 ### Done, I have now created a working add-on!
 
