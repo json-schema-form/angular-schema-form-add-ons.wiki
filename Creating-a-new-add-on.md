@@ -18,6 +18,18 @@ Try to make the add-on implement and use as many of the existing options and fea
 
 The technical documentation on how to extend ASF is version specific, and therefore located [here](https://github.com/OptimalBPM/angular-schema-form-add-ons/blob/master/documentation/extending.md)
 
+## How should I build it?
+
+What? Building a script application? Yes, yo have to.
+In the most basic case, which is applicably to basically all ASF add-ons, they are:
+* concatenation - Creating the .js-files that are actually run by the web application. Mainly, this is about injecting the template caches into the top of the files.
+* minification - to lessen the amount of data having to be loaded by the client, all empty space is removed, the syntax tree is optimized, and all variable and function names are shortened. This [uglyfication](http://lisperator.net/uglifyjs/) often result in significantly smaller(and harder to read) code.
+
+There is also actual compilation in some cases, for example if a project uses Typescript([which could be considered a good idea, soon](http://blogs.msdn.com/b/typescript/archive/2015/03/05/angular-2-0-built-on-typescript.aspx)).
+
+The convention for ASF add-ons is using gulp. It is therefore highly recommended to use that as well, as it then will become far easier to get help here.
+
+ 
 ### How should I approach the project?
 
 Think long-term. Be a collaborator. Welcome and value other's input.
