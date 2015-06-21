@@ -3,7 +3,9 @@ When you first start developing an add-on, there are some considerations to be m
 ### Should I create it?
 
 Before you start of creating a new add-on, look at the list of published add-ons at [schemaform.io](http://schemaform.io/) and check if someone hasn't already done it. May sound obvious, but people have reinvented the wheel before. 
+
 Open source is about collaboration, and unless you after a long discussion realize that you have unresolvable creative and technical differences, you should try and get involved in and improve an existing project first. 
+
 Also, there is often a little bit more to things than it seems, and collaborating is more fun. :-)
 
 ### Where should I put it?
