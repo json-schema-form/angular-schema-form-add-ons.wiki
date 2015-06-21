@@ -33,8 +33,25 @@ The convention for ASF add-ons is using gulp. It is therefore highly recommended
 ### How should I approach the project?
 
 Think long-term. Be a collaborator. Welcome and value other's input.
-If the project succeeds, it will be in use for several years. It is seldom that life doesn't change at all, so think cooperation and try to entice and invite other developers to share the experience with you. 
+If the project succeeds, it will be in use for several years. It is seldom that life doesn't change at all, so think cooperation and try to entice and invite other developers to share the experience with you.
 
+Learn:
+* all git hub concepts, like issues and pull requests.
+* if you want help, and you want people to bother with helping you, it is a good thing to learn create a plunkr example. Remember, this is open source, *no one* is obliged to help you. So be super nice and don't ask questions where the responder has to do your work. Do not use slang. Carefully proofread your question.
+
+Do:
+* add a gitter chat to your project. This is a really nice way to 
+* put effort in writing the documentation for your add on. This is *very* important. 
+
+And one last thing, the language in open source is almost exclusively English. 
+Poor language can make it almost impossible to understand an already complicated problem.
+
+If you have poor command of English, it is especially important to use examples when explaining yourself(plunkr etc.). Keep sentences short, use short paragraphs. 
+
+
+### Done, I have now created a working add-on!
+
+Well done! But you are not completely done, if you want anyone else is to see it, you will need to [publish it]()
 ### I still do not know what to do!
 
 No problem, we are here to help, ask the other add-on developers in the gitter chat room: [![ASFAO gitter room https://gitter.im/OptimalBPM/angular-schema-form-add-ons](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/OptimalBPM/angular-schema-form-add-ons?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
