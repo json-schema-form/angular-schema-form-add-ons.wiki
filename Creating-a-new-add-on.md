@@ -6,8 +6,6 @@ Before you start of creating a new add-on, look at the list of published add-ons
 
 Open source is about collaboration, and unless you after a long discussion realize that you have unresolvable creative and technical differences, you should try and get involved in and improve an existing project first. 
 
-Also, and collaborating is more fun. :)
-
 If you didn't find a matching add-on, then by all means, continue reading:
 
 ### Where should I put it?
