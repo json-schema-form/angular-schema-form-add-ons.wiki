@@ -23,7 +23,7 @@ The technical documentation on how to extend ASF is version specific, and theref
 What? Building a script application? Yes, yo have to. This is actually required, not a consideration per se.
 In the most basic case, which is applicable to all ASF add-ons, these steps are needed:
 * concatenation - Creating the .js-files that are actually run by the web application. Mainly, this is about injecting the template caches into the top of the files.
-* minification - to lessen the amount of data having to be loaded by the client, all empty space is removed, the syntax tree is optimized, and all variable and function names are shortened. This [uglyfication](http://lisperator.net/uglifyjs/) often result in significantly smaller(and harder to read) code.
+* minification - To lessen the amount of data having to be loaded by the client, all empty space is removed, the syntax tree is optimized, and all variable and function names are shortened. This [uglyfication](http://lisperator.net/uglifyjs/) often result in significantly smaller(and harder to read) code.
 
 There is also actual compilation in some cases, for example if a project uses Typescript([which could be considered a good idea, soon](http://blogs.msdn.com/b/typescript/archive/2015/03/05/angular-2-0-built-on-typescript.aspx)).
 
