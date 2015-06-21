@@ -37,11 +37,14 @@ If the project succeeds, it will be in use for several years. It is seldom that 
 
 Learn:
 * all git hub concepts, like issues and pull requests.
-* if you want help, and you want people to bother with helping you, it is a good thing to learn create a plunkr example. Remember, this is open source, *no one* is obliged to help you. So be super nice and don't ask questions where the responder has to do your work. Do not use slang. Carefully proofread your question.
+* to create a plunkr example, it is useful to get help, but also to pinpoint a problem. 
 
 Do:
 * add a gitter chat to your project. This is a really nice way to 
 * put effort in writing the documentation for your add on. This is *very* important. 
+
+
+Remember, this is open source, *no one* is obliged to help you. So be super nice and don't ask questions where the responder has to do your work. Do not use slang. Carefully proofread your question.
 
 And one last thing, the language in open source is almost exclusively English. 
 Poor language can make it almost impossible to understand an already complicated problem.
