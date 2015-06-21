@@ -8,7 +8,7 @@ Open source is about collaboration, and unless you after a throrough discussion 
 
 If you didn't find a matching add-on, then by all means, continue reading:
 
-### Where should I put it?
+### Where should I host it?
 
 Here on Github. It can be located anywhere, but ASF is located here, and Github is integrated with linking and lots of other features that makes it beneficial.
 
