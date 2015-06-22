@@ -1,13 +1,15 @@
 When the add-on is done and ready for the world to see, it need to be registered in the main packages repositories.
 
+
+It is recommended to cope and edit files from the [examples](https://github.com/OptimalBPM/angular-schema-form-add-ons/tree/master/examples).
+
+
 ##Bower
 
-..todo: Add bower publishing instructions
+Follow the [instructions for registering a bower package](http://bower.io/docs/creating-packages/#register)
 
 ## NPM
-
-..todo: Add NPM publishing instructions
-
+Follow the [instructions for publishing an NPM package](https://docs.npmjs.com/getting-started/publishing-npm-packages)
 
 ## schemaform.io 
 
