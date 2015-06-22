@@ -4,7 +4,7 @@ When you first start developing an add-on, there are some considerations to be m
 
 Before you start of creating a new add-on, look at the list of published add-ons at [schemaform.io](http://schemaform.io/) and check if someone hasn't already done it. May sound obvious, but people have reinvented the wheel before. 
 
-Open source is about collaboration, and unless you after a throrough discussion realize that you have unsolvable creative and technical differences, you should try and get involved in and improve an existing project first. 
+Open source is about collaboration, and unless you after a thorough discussion realize that you have unsolvable creative and technical differences, you should try and get involved in and improve an existing project first. 
 
 If you didn't find a matching add-on, then by all means, continue reading:
 
@@ -17,6 +17,8 @@ Here on Github. It can be located anywhere, but ASF is located here, and Github 
 The norm is angular-schema-form-**my-add-on-name**. I is recommended that you follow that standard, if for no other reason, because that is one of the ways schemaform.io compiles its list.
 
 ### How should I code it?
+
+First, try and base it on an existing [example](https://github.com/OptimalBPM/angular-schema-form-add-ons/tree/master/examples). There are lots of things that are easy to forget and hard to configure, like packaging and build environment. Also, the examples follow the conventions of ASF.
 
 Try to make the add-on implement and use as many of the existing options and features of ASF as possible.  If you, for example, want to extend some built-in component, make your add-on act as the built-in component(within reason of course), so that users can easily change to and from using it. 
 
