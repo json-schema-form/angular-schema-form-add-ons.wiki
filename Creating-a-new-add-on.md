@@ -22,6 +22,8 @@ The norm is angular-schema-form-**my-add-on-name**. I is recommended that you fo
 
 First, try and base it on an existing [example](https://github.com/OptimalBPM/angular-schema-form-add-ons/tree/master/examples). There are lots of things that are easy to forget and hard to configure, like packaging and build environment. Also, the examples follow the conventions of ASF.
 
+To help you out with that, there is a [python-tool that creates a new add-on](https://github.com/OptimalBPM/angular-schema-form-add-ons/tree/master/tools) based on the "minimal" example. It renames all constants, files and so on.
+
 Try to make the add-on implement and use as many of the existing options and features of ASF as possible.  If you, for example, want to extend some built-in component, make your add-on act as the built-in component(within reason of course), so that users can easily change to and from using it. 
 
 The technical documentation on how to extend ASF is version specific, and therefore located [here](https://github.com/OptimalBPM/angular-schema-form-add-ons/blob/master/documentation/extending.md). 
