@@ -4,9 +4,7 @@ When you first start developing an add-on, there are some considerations to be m
 
 Before you start of creating a new add-on, look at the list of published add-ons at [schemaform.io](http://schemaform.io/) and check if someone hasn't already done it. May sound obvious, but people have reinvented the wheel before. 
 
-To help you out with that, there is a [python-tool that creates a new add-on](https://github.com/OptimalBPM/angular-schema-form-add-ons/tree/master/tools) based on the "minimal" example. It renames all constants, files and so on.
-
-Open source is about collaboration, and unless you after a thorough discussion realize that you have unsolvable creative and technical differences, you should try and get involved in and improve an existing project first. 
+Also, Open Source is about collaboration, and unless you after a thorough discussion realize that you have unsolvable creative and technical differences, you should try and get involved in and improve an existing project first. 
 
 If you didn't find a matching add-on, then by all means, continue reading:
 
