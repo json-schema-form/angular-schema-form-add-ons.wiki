@@ -22,10 +22,10 @@ First, try and base it on an existing [example](https://github.com/OptimalBPM/an
 
 To help you out with that, there is a [python-tool that creates a new add-on](https://github.com/OptimalBPM/angular-schema-form-add-ons/tree/master/tools) based on the "minimal" example. It renames all constants, files and so on.
 
-**Do not use controllers**
+**Do not use stand-alone controllers**
 
-First, [controllers are going away in Angular2](http://blog.mgechev.com/2015/04/06/angular2-first-impressions/#angular2-has-no-controllers), and second, [they are bad design](
-http://teropa.info/blog/2014/10/24/how-ive-improved-my-angular-apps-by-banning-ng-controller.html), so do not use them. 
+First, [ng-controller is going away in Angular2](http://blog.mgechev.com/2015/04/06/angular2-first-impressions/#angular2-has-no-controllers), and second, [it is bad design](
+http://teropa.info/blog/2014/10/24/how-ive-improved-my-angular-apps-by-banning-ng-controller.html), so do not use it. 
 
 Try to make the add-on implement and use as many of the existing options and features of ASF as possible.  If you, for example, want to extend some built-in component, make your add-on act as the built-in component(within reason of course), so that users can easily change to and from using it. 
 
