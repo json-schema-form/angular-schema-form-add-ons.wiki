@@ -25,7 +25,7 @@ To help you out with that, there is a [python-tool that creates a new add-on](ht
 **Do not use stand-alone controllers**
 
 First, [ng-controller is going away in Angular2](http://blog.mgechev.com/2015/04/06/angular2-first-impressions/#angular2-has-no-controllers), and second, [it is bad design](
-http://teropa.info/blog/2014/10/24/how-ive-improved-my-angular-apps-by-banning-ng-controller.html), so do not use it. 
+http://teropa.info/blog/2014/10/24/how-ive-improved-my-angular-apps-by-banning-ng-controller.html), so do not use it. Instead, use directives and use a controller in it.
 
 Try to make the add-on implement and use as many of the existing options and features of ASF as possible.  If you, for example, want to extend some built-in component, make your add-on act as the built-in component(within reason of course), so that users can easily change to and from using it. 
 
