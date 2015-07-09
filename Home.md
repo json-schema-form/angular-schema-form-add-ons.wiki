@@ -1,4 +1,6 @@
-Welcome to the angular-schema-form-plugins wiki!
+Welcome to the angular-schema-form-add-ons wiki!
+
+The purpose of the repository and this wiki is to simplify and unify ASF add-on(not *plug-in*, *add-in* or *component* :-) ) development. 
 
 Here you can find general advice, guides and documentation that is not coupled to a certain version of Angular schema form.
 
