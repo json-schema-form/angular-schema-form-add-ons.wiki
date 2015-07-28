@@ -11,6 +11,13 @@ Follow the [instructions for registering a bower package](http://bower.io/docs/c
 ## NPM
 Follow the [instructions for publishing an NPM package](https://docs.npmjs.com/getting-started/publishing-npm-packages)
 
+## JSPM
+JSPM is a really nifty SystemJS-based package manager that integrates ES6-modules and stuff like that, basically centralizing dependencies into package.json, so one doesn't have to redo the dependency definitions everywhere. 
+
+Plug-in developers should take a look att JSPM, it is cool stuff, getting a next-big-thing-feeling here. Sort of: http://jspm.io/
+
+To add your component to the JSPM registry, simply make a pull request to https://github.com/jspm/registry/blob/master/registry.json
+
 ## schemaform.io 
 
 The add-on list on schemaform.io is periodically and automatically compiled from bower registrations, so a bower registration is a requirement.
