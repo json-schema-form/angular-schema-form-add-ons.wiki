@@ -61,7 +61,7 @@ If the project succeeds, it will be in use for several years. It is seldom that 
 * put effort in writing the documentation for your add on. This is *very* important. Do not expect people to follow links too much, those are for reference stuff.
 * consider what options you should implement:
    * To be a well behaved ASF add-on, it needs to support the relevant [ASF built-in options](https://github.com/json-schema-form/angular-schema-form/blob/development/docs/index.md#standard-options). Check which may apply to you add-on and add support for them. Try setting first, many you support without knowing it.
-   * It may be hard to guess what options users want, but usually, the common thing is that people simply want to pass on settings to the object you are wrapping. If you pass on [those](https://github.com/szimek/signature_pad#options), and set reasonable defaults, that will probably satisfy most.
+   * It may be hard to guess what options users want, but usually, the common thing is that people simply want to pass on settings to the object you are wrapping. If you pass on [those (for example)](https://github.com/szimek/signature_pad#options), and set reasonable defaults, that will probably satisfy most.
 
 #### Remember:
 * This is open source, and unless you are paying for it, *no one* is obliged to help you. So be super nice and don't ask questions where the responder has to do your work. Do not use slang. Carefully proofread your question.
