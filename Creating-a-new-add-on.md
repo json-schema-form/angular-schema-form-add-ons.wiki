@@ -8,6 +8,9 @@ Also, Open Source is about collaboration, and unless you after a thorough discus
 
 If you didn't find a matching add-on, then by all means, continue reading:
 
+### Can I release it?
+
+If it is code that have been developed as part of a commercial project, [there might be some issues to consider](Can%27t-release%3F-Employer-Client-IP-issues%3F).
 ### Where should I host it?
 
 Here on Github. It can be located anywhere, but ASF is located here, and Github is integrated with linking and lots of other features that makes it beneficial.
