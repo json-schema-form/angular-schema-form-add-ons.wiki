@@ -57,7 +57,7 @@ If the project succeeds, it will be in use for several years. It is seldom that 
 * to create a plunkr example, it is useful to get help, but also to pinpoint a problem. 
 
 #### Do:
-* add a gitter chat to your project. This is a really nice way to 
+* add a gitter chat to your project. This is a really nice way to connect and discuss.
 * put effort in writing the documentation for your add on. This is *very* important. Do not expect people to follow links too much, those are for reference stuff.
 * consider what options you should implement:
    * To be a well behaved ASF add-on, it needs to support the relevant [ASF built-in options](https://github.com/json-schema-form/angular-schema-form/blob/development/docs/index.md#standard-options). Check which may apply to you add-on and add support for them. Try setting first, many you support without knowing it.
