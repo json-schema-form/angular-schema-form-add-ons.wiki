@@ -11,3 +11,5 @@ Some add-on developers encounter problems when their clients (quite understandab
 2. Security issues: Add-ons are fringe UI functionality. If security is not only client-side, but in UI add-ons, there are other problems that need to be addressed. Either way, general UI-components should not give many insights into business processes and practises. 
 3. Intellectual property value: Is this technology *really* so forefront and unique that it can be sold to other companies? If so, remember that web clients in general are practically impossible to protect from reverse engineering.
 
+### Possibilities
+If you company or employer uses json-schema-form-based techniques, please consider joining the json-schema-form consortium. 
